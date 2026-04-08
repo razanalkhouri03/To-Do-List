@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Liste</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Meine To-Do-Liste</h1>
+
+        <!-- Eingabe -->
+        <div class="input-group">
+            <input type="text" id="todo-input" placeholder="Neue Aufgabe...">
+            <input type="date" id="todo-date">
+            <select id="todo-category">
+                <option value="Privat">Privat</option>
+                <option value="Schule">Schule</option>
+                <option value="Arbeit">Arbeit</option>
+            </select>
+            <button id="add-btn">Hinzufügen</button>
+        </div>
+
+        <!-- Filter -->
+        <div class="filters">
+            <button id="filter-all">Alle</button>
+            <button id="filter-open">Offen</button>
+            <button id="filter-done">Erledigt</button>
+        </div>
+
+        <div class="filters second-row">
+            <button class="cat-filter" data-cat="all">Alle Kategorien</button>
+            <button class="cat-filter" data-cat="Privat">Privat</button>
+            <button class="cat-filter" data-cat="Schule">Schule</button>
+            <button class="cat-filter" data-cat="Arbeit">Arbeit</button>
+        </div>
+
+        <!-- Liste -->
+        <ul id="todo-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
